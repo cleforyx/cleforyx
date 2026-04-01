@@ -109,9 +109,7 @@ We publish free platforms and tools here on GitHub for the global community. For
 ![React Native](https://img.shields.io/badge/React_Native-111111?style=flat-square&logo=react&logoColor=00d4a8)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=00d4a8)
 ![MongoDB](https://img.shields.io/badge/MongoDB-111111?style=flat-square&logo=mongodb&logoColor=00d4a8)
-![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=00d4a8)
-![AWS](https://img.shields.io/badge/AWS-111111?style=flat-square&logo=amazon-aws&logoColor=00d4a8)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-111111?style=flat-square&logo=tailwind-css&logoColor=00d4a8)
+![Capacitor](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=00d4a8)
 
 </div>
 
