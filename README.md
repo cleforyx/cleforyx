@@ -11,7 +11,6 @@
 ![Founded](https://img.shields.io/badge/FOUNDED-2025-00d4a8?style=flat-square&labelColor=111111&fontFamily=JetBrains+Mono)
 ![Location](https://img.shields.io/badge/BASED_IN-Accra%2C_Ghana-00d4a8?style=flat-square&labelColor=111111)
 ![Mission](https://img.shields.io/badge/MISSION-People_First-00d4a8?style=flat-square&labelColor=111111)
-![Open Source](https://img.shields.io/badge/OPEN_SOURCE-Yes-00d4a8?style=flat-square&labelColor=111111)
 
 <br/>
 
