@@ -133,7 +133,7 @@ We publish free platforms and tools here on GitHub for the global community. For
       "stack": ["React", "Node.js", "TypeScript", "PostgreSQL"]
     },
     {
-      "handle": "CypherSync",
+      "handle": "Cypher",
       "role": "Developer",
       "expertise": "Frontend Development",
       "stack": ["React", "Next.js", "Tailwind CSS", "Flutter"]
